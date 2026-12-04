@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# Local tooling
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

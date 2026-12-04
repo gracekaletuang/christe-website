@@ -1,0 +1,1339 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHRISTÉ — Brand Identity &amp; Guidelines</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;family=Red+Hat+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal-section {
+        opacity: 1;
+        transform: translateY(0);
+        transition: opacity 600ms cubic-bezier(0.2, 0, 0, 1), transform 600ms cubic-bezier(0.2, 0, 0, 1);
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-burgundy selection:text-ivory">
+
+  <!-- Sticky Editorial Navigation -->
+  <header class="sticky top-0 z-50 bg-ivory border-b border-light-outline">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
+      <a href="#home" class="font-display text-headline-md uppercase tracking-widest text-brand-black hover:text-burgundy transition-colors duration-state-change">
+        CHRISTÉ
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+        <a href="#home" data-i18n="nav.home" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Home</a>
+        <a href="#about" data-i18n="nav.about" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">About</a>
+        <a href="#identity" data-i18n="nav.identity" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Identity</a>
+        <a href="#products" data-i18n="nav.products" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Products</a>
+        <a href="#packaging" data-i18n="nav.packaging" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Packaging</a>
+        <a href="#contact" data-i18n="nav.contact" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <div class="flex items-center gap-2 font-label text-label-sm uppercase" role="group" aria-label="Language switcher">
+          <button type="button" data-lang-btn="en" class="lang-btn text-burgundy underline underline-offset-4 transition-colors duration-state-change">EN</button>
+          <span class="text-light-outline" aria-hidden="true">|</span>
+          <button type="button" data-lang-btn="id" class="lang-btn text-light-on-surface-variant hover:text-burgundy transition-colors duration-state-change">ID</button>
+        </div>
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 bg-transparent text-light-on-surface border border-light-outline rounded-none transition-colors duration-state-change hover:border-brand-black">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-light-outline px-6 py-6">
+      <nav aria-label="Mobile" class="flex flex-col gap-4">
+        <a href="#home" data-i18n="nav.home" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Home</a>
+        <a href="#about" data-i18n="nav.about" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">About</a>
+        <a href="#identity" data-i18n="nav.identity" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Identity</a>
+        <a href="#colors" data-i18n="nav.colors" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Color Palette</a>
+        <a href="#typography" data-i18n="nav.typography" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Typography</a>
+        <a href="#products" data-i18n="nav.products" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Products</a>
+        <a href="#packaging" data-i18n="nav.packaging" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Packaging</a>
+        <a href="#contact" data-i18n="nav.contact" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- PAGE 1: HOME / HERO -->
+    <section id="home" class="relative bg-brand-black text-ivory overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[640px]">
+        <!-- Editorial Left Column -->
+        <div class="lg:col-span-5 bg-burgundy text-ivory px-6 sm:px-10 lg:px-14 py-16 lg:py-24 flex flex-col justify-between gap-12">
+          <div class="flex flex-col gap-3">
+            <span data-i18n="hero.eyebrow" class="font-label text-label-sm uppercase text-cream" data-design-text-token="label-sm">Brand Identity Manual</span>
+            <p class="font-display text-headline-lg-mobile md:text-headline-lg uppercase tracking-widest text-ivory" data-design-text-token="headline-lg">CHRISTÉ</p>
+          </div>
+
+          <div class="flex flex-col gap-6">
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-ivory text-balance" data-design-text-token="display-lg">
+              Elegance in Every Step.
+            </h1>
+            <p id="hero-tagline-id" class="hidden font-display text-title-lg italic text-champagne">
+              Keanggunan dalam Setiap Langkah.
+            </p>
+            <p data-i18n="hero.subtitle" class="font-body text-body-lg text-cream max-w-prose text-pretty" data-design-text-token="body-lg">
+              A timeless expression of feminine elegance.
+            </p>
+            <div class="pt-2">
+              <a href="#identity" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-8 py-4 bg-ivory text-brand-black border border-ivory rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-champagne hover:border-champagne focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory">
+                <span data-i18n="hero.cta" class="font-label text-label-lg" data-design-text-token="label-lg">Discover Our Identity</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="pt-6 border-t border-champagne/30 flex items-center justify-between gap-4">
+            <span data-i18n="hero.house" class="font-label text-label-sm uppercase text-cream" data-design-text-token="label-sm">Women&#39;s Footwear House</span>
+            <span data-i18n="hero.origin" class="font-mono text-mono-sm text-cream" data-design-text-token="mono-sm">EST. INDONESIA</span>
+          </div>
+        </div>
+
+        <!-- Editorial Hero Photograph -->
+        <div class="lg:col-span-7 relative min-h-[420px] lg:min-h-[640px]">
+          <img src="images/hero-burgundy-stiletto-steps.jpg" alt="Woman wearing CHRISTÉ deep burgundy satin pointed-toe stiletto heels on warm cream travertine marble steps" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-brand-black/20 pointer-events-none"></div>
+          <div class="absolute bottom-6 right-6 bg-ivory/95 px-5 py-3 border border-light-outline">
+            <p data-i18n="hero.badge" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Old Money Luxury Aesthetic</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: ABOUT CHRISTÉ -->
+    <section id="about" class="reveal-section bg-light-surface py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <!-- Left Editorial Image -->
+          <div class="lg:col-span-5">
+            <div class="bg-cream p-3 border border-light-outline-variant">
+              <img src="images/about-atelier-craftsmanship.jpg" alt="Artisanal luxury shoemaking atelier with burgundy leather swatches and brass tools" class="w-full aspect-[3/4] object-cover">
+            </div>
+            <p data-i18n="about.caption" class="font-label text-label-sm uppercase text-light-on-surface-variant mt-4" data-design-text-token="label-sm">
+              Indonesian Craftsmanship · European Sensibility
+            </p>
+          </div>
+
+          <!-- Right Editorial Narrative -->
+          <div class="lg:col-span-7 flex flex-col gap-10">
+            <div class="flex flex-col gap-4 border-b border-light-outline pb-8">
+              <span data-i18n="about.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">02 — About CHRISTÉ</span>
+              <h2 data-i18n="about.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface text-balance" data-design-text-token="display-md">
+                Quiet Confidence, Enduring Craft
+              </h2>
+              <p data-i18n="about.overview" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                CHRISTÉ is an Indonesian women&#39;s footwear brand that combines timeless elegance with modern femininity. Crafted for women aged 18–35, every silhouette balances classic old-money restraint with contemporary wearability.
+              </p>
+            </div>
+
+            <!-- Philosophy Quote -->
+            <blockquote class="bg-cream border-l-2 border-burgundy p-8">
+              <span data-i18n="about.philosophyLabel" class="font-label text-label-sm uppercase text-burgundy block mb-3" data-design-text-token="label-sm">Brand Philosophy</span>
+              <p data-i18n="about.philosophy" class="font-display text-headline-md text-brand-black italic text-pretty" data-design-text-token="headline-md">
+                &#34;Elegance is not simply about appearance, but about confidence, individuality, and the way a woman carries herself.&#34;
+              </p>
+            </blockquote>
+
+            <!-- Story, Vision & Mission -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="flex flex-col gap-2">
+                <h3 data-i18n="about.visionTitle" class="font-title text-title-lg uppercase text-light-on-surface" data-design-text-token="title-lg">Our Vision</h3>
+                <p data-i18n="about.visionBody" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  To become a recognized Indonesian footwear brand known for elegant designs, quality, and timeless fashion.
+                </p>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 data-i18n="about.missionTitle" class="font-title text-title-lg uppercase text-light-on-surface" data-design-text-token="title-lg">Our Mission</h3>
+                <p data-i18n="about.missionBody" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  To create elegant, versatile, and high-quality heels that empower women to feel confident in every occasion.
+                </p>
+              </div>
+            </div>
+
+            <!-- Brand Values -->
+            <div class="pt-6 border-t border-light-outline">
+              <span data-i18n="about.valuesLabel" class="font-label text-label-sm uppercase text-burgundy block mb-5" data-design-text-token="label-sm">Five Core Brand Values</span>
+              <div class="grid grid-cols-2 sm:grid-cols-5 gap-4">
+                <div class="border border-light-outline-variant bg-cream/60 p-4 text-center">
+                  <span data-i18n="about.val1" class="font-title text-title-lg text-brand-black block" data-design-text-token="title-lg">Elegance</span>
+                </div>
+                <div class="border border-light-outline-variant bg-cream/60 p-4 text-center">
+                  <span data-i18n="about.val2" class="font-title text-title-lg text-brand-black block" data-design-text-token="title-lg">Quality</span>
+                </div>
+                <div class="border border-light-outline-variant bg-cream/60 p-4 text-center">
+                  <span data-i18n="about.val3" class="font-title text-title-lg text-brand-black block" data-design-text-token="title-lg">Confidence</span>
+                </div>
+                <div class="border border-light-outline-variant bg-cream/60 p-4 text-center">
+                  <span data-i18n="about.val4" class="font-title text-title-lg text-brand-black block" data-design-text-token="title-lg">Timelessness</span>
+                </div>
+                <div class="border border-light-outline-variant bg-cream/60 p-4 text-center col-span-2 sm:col-span-1">
+                  <span data-i18n="about.val5" class="font-title text-title-lg text-brand-black block" data-design-text-token="title-lg">Femininity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: BRAND IDENTITY -->
+    <section id="identity" class="reveal-section bg-cream py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-16">
+        <!-- Section Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="identity.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">03 — Brand Identity</span>
+            <h2 data-i18n="identity.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Wordmark &amp; Monogram System
+            </h2>
+          </div>
+          <p data-i18n="identity.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Set in classic uppercase serif proportions with measured letter spacing, the CHRISTÉ wordmark and C + É monogram avoid excessive ornament in favor of architectural clarity.
+          </p>
+        </div>
+
+        <!-- Primary Wordmark & Secondary Monogram -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-7 bg-ivory border border-light-outline p-10 lg:p-14 flex flex-col justify-between gap-10">
+            <div class="flex items-center justify-between">
+              <span data-i18n="identity.wordmarkLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Primary Wordmark</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SERIF · TRACKED +120</span>
+            </div>
+            <div class="py-10 flex items-center justify-center border-y border-light-outline-variant">
+              <span class="font-display text-display-lg uppercase tracking-widest text-brand-black select-none">CHRISTÉ</span>
+            </div>
+            <p data-i18n="identity.wordmarkDesc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              The primary wordmark anchors all flagship digital surfaces, editorial headers, shoe boxes, and campaign lockups. The acute accent on É honors European heritage and must never be omitted.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 bg-ivory border border-light-outline p-10 lg:p-14 flex flex-col justify-between gap-10">
+            <div class="flex items-center justify-between">
+              <span data-i18n="identity.monogramLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Secondary Monogram</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">C + É LOCKUP</span>
+            </div>
+            <div class="py-8 flex items-center justify-center border-y border-light-outline-variant">
+              <svg width="112" height="112" viewBox="0 0 112 112" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="CHRISTÉ C + É Monogram">
+                <circle cx="56" cy="56" r="52" stroke="#C6A15B" stroke-width="1"></circle>
+                <text x="27" y="71" font-family="Cormorant Garamond, serif" font-size="48" font-weight="500" fill="#171717">C</text>
+                <text x="53" y="71" font-family="Cormorant Garamond, serif" font-size="48" font-weight="500" fill="#702D3B">É</text>
+              </svg>
+            </div>
+            <p data-i18n="identity.monogramDesc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Combines C and É in a balanced, interlocking composition framed by a fine hairline ring. Used on dust bags, shoe insoles, tissue seals, and social avatars.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Color Variations -->
+        <div class="flex flex-col gap-6">
+          <span data-i18n="identity.variationsLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Approved Color Variations</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-ivory border border-light-outline p-8 flex flex-col items-center justify-between gap-6">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant self-start" data-design-text-token="mono-sm">01 · BLACK ON IVORY</span>
+              <span class="font-display text-headline-lg uppercase tracking-widest text-brand-black py-4">CHRISTÉ</span>
+              <span data-i18n="identity.var1" class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Primary Print &amp; Web</span>
+            </div>
+
+            <div class="bg-brand-black border border-brand-black p-8 flex flex-col items-center justify-between gap-6">
+              <span class="font-mono text-mono-sm text-cream self-start" data-design-text-token="mono-sm">02 · WHITE ON BLACK</span>
+              <span class="font-display text-headline-lg uppercase tracking-widest text-ivory py-4">CHRISTÉ</span>
+              <span data-i18n="identity.var2" class="font-label text-label-sm uppercase text-cream" data-design-text-token="label-sm">Dark Editorial &amp; Bags</span>
+            </div>
+
+            <div class="bg-cream border border-light-outline p-8 flex flex-col items-center justify-between gap-6">
+              <span class="font-mono text-mono-sm text-burgundy self-start" data-design-text-token="mono-sm">03 · BURGUNDY ON CREAM</span>
+              <span class="font-display text-headline-lg uppercase tracking-widest text-burgundy py-4">CHRISTÉ</span>
+              <span data-i18n="identity.var3" class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Dust Bags &amp; Stationery</span>
+            </div>
+
+            <div class="bg-burgundy border border-burgundy p-8 flex flex-col items-center justify-between gap-6">
+              <span class="font-mono text-mono-sm text-cream self-start" data-design-text-token="mono-sm">04 · GOLD ON BURGUNDY</span>
+              <span class="font-display text-headline-lg uppercase tracking-widest text-gold py-4">CHRISTÉ</span>
+              <span data-i18n="identity.var4" class="font-label text-label-sm uppercase text-ivory" data-design-text-token="label-sm">Foil Stamping &amp; Boxes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clear Space, Minimum Size, Correct & Incorrect Usage -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Clear Space & Min Size -->
+          <div class="lg:col-span-5 bg-ivory border border-light-outline p-8 flex flex-col justify-between gap-8">
+            <div>
+              <span data-i18n="identity.clearSpaceLabel" class="font-label text-label-sm uppercase text-burgundy block mb-4" data-design-text-token="label-sm">Clear Space &amp; Minimum Size</span>
+              <div class="border border-dashed border-gold p-8 flex items-center justify-center bg-cream/40 relative">
+                <span class="font-mono text-mono-sm text-burgundy absolute top-2 left-3">x</span>
+                <span class="font-mono text-mono-sm text-burgundy absolute bottom-2 right-3">x</span>
+                <div class="border border-light-outline px-6 py-3 bg-ivory">
+                  <span class="font-display text-headline-md uppercase tracking-widest text-brand-black">CHRISTÉ</span>
+                </div>
+              </div>
+              <p data-i18n="identity.clearSpaceDesc" class="font-body text-body-md text-light-on-surface-variant mt-4 text-pretty" data-design-text-token="body-md">
+                Maintain a minimum clear space equal to the cap-height of the letter C (x) on all four sides.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-6 border-t border-light-outline-variant">
+              <div>
+                <span data-i18n="identity.wordmarkMin" class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Wordmark Min</span>
+                <span class="font-mono text-mono-sm text-brand-black" data-design-text-token="mono-sm">120px / 32mm</span>
+              </div>
+              <div>
+                <span data-i18n="identity.monogramMin" class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Monogram Min</span>
+                <span class="font-mono text-mono-sm text-brand-black" data-design-text-token="mono-sm">36px / 10mm</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Correct vs Incorrect Usage -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="bg-ivory border border-light-outline p-8 flex flex-col gap-5">
+              <div class="flex items-center gap-2 text-burgundy">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                <h3 data-i18n="identity.correctTitle" class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Correct Usage</h3>
+              </div>
+              <ul class="flex flex-col gap-3 font-body text-body-md text-light-on-surface-variant">
+                <li data-i18n="identity.do1">Use approved solid brand grounds: Ivory, Cream, Burgundy, or Black.</li>
+                <li data-i18n="identity.do2">Preserve the acute accent on the final É in every application.</li>
+                <li data-i18n="identity.do3">Respect clear space and minimum size thresholds across print and digital.</li>
+                <li data-i18n="identity.do4">Use gold foil exclusively on dark burgundy or obsidian packaging surfaces.</li>
+              </ul>
+            </div>
+
+            <div class="bg-ivory border border-light-outline p-8 flex flex-col gap-5">
+              <div class="flex items-center gap-2 text-brand-black">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">cancel</span>
+                <h3 data-i18n="identity.incorrectTitle" class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Incorrect Usage</h3>
+              </div>
+              <ul class="flex flex-col gap-3 font-body text-body-md text-light-on-surface-variant">
+                <li data-i18n="identity.dont1">Never stretch, condense, or distort the wordmark proportions.</li>
+                <li data-i18n="identity.dont2">Never apply drop shadows, outer glows, gradients, or outlines.</li>
+                <li data-i18n="identity.dont3">Never place the logo over busy photography without clean negative space.</li>
+                <li data-i18n="identity.dont4">Never substitute the serif typeface or drop the É accent mark.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: COLOR PALETTE -->
+    <section id="colors" class="reveal-section bg-light-surface py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="colors.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">04 — Color Palette</span>
+            <h2 data-i18n="colors.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Six Signature Tones
+            </h2>
+          </div>
+          <p data-i18n="colors.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Ivory and cream establish luminous negative space; burgundy and black anchor authority; gold and champagne are reserved strictly for refined details. Click any HEX code to copy.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Burgundy -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-burgundy p-6 flex items-end justify-between">
+              <span data-i18n="colors.primary" class="font-label text-label-sm uppercase text-ivory" data-design-text-token="label-sm">Primary Color</span>
+              <span class="font-mono text-mono-sm text-cream">#702D3B</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Burgundy</h3>
+                <button type="button" data-copy-hex="#702D3B" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.burgundyDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Hero anchors, signature packaging boxes, primary CTAs, and editorial accents.
+              </p>
+            </div>
+          </article>
+
+          <!-- Black -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-brand-black p-6 flex items-end justify-between">
+              <span data-i18n="colors.primary" class="font-label text-label-sm uppercase text-ivory" data-design-text-token="label-sm">Primary Color</span>
+              <span class="font-mono text-mono-sm text-cream">#171717</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Black</h3>
+                <button type="button" data-copy-hex="#171717" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.blackDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Primary typography, crisp contrast, grosgrain ribbons, and structural borders.
+              </p>
+            </div>
+          </article>
+
+          <!-- Ivory -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-ivory border-b border-light-outline-variant p-6 flex items-end justify-between">
+              <span data-i18n="colors.secondary" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Secondary Color</span>
+              <span class="font-mono text-mono-sm text-brand-black">#F5F0E6</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Ivory</h3>
+                <button type="button" data-copy-hex="#F5F0E6" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.ivoryDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Dominant page canvas, generous whitespace, tissue paper, and stationery grounds.
+              </p>
+            </div>
+          </article>
+
+          <!-- Cream -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-cream border-b border-light-outline-variant p-6 flex items-end justify-between">
+              <span data-i18n="colors.secondary" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Secondary Color</span>
+              <span class="font-mono text-mono-sm text-brand-black">#F3E8D9</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Cream</h3>
+                <button type="button" data-copy-hex="#F3E8D9" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.creamDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Alternating editorial sections, cotton dust bags, and soft product backdrops.
+              </p>
+            </div>
+          </article>
+
+          <!-- Gold -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-gold p-6 flex items-end justify-between">
+              <span data-i18n="colors.accent" class="font-label text-label-sm uppercase text-brand-black" data-design-text-token="label-sm">Accent Color</span>
+              <span class="font-mono text-mono-sm text-brand-black">#C6A15B</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Gold</h3>
+                <button type="button" data-copy-hex="#C6A15B" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.goldDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Sparing luxury accents, foil-stamped wordmarks, monogram rings, and hardware.
+              </p>
+            </div>
+          </article>
+
+          <!-- Champagne -->
+          <article class="border border-light-outline bg-ivory flex flex-col">
+            <div class="h-44 bg-champagne p-6 flex items-end justify-between">
+              <span data-i18n="colors.accent" class="font-label text-label-sm uppercase text-brand-black" data-design-text-token="label-sm">Accent Color</span>
+              <span class="font-mono text-mono-sm text-brand-black">#C8A46A</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-lg uppercase text-brand-black" data-design-text-token="title-lg">Champagne</h3>
+                <button type="button" data-copy-hex="#C8A46A" data-i18n="colors.copy" class="copy-hex-btn font-mono text-mono-sm text-burgundy hover:text-brand-black border border-light-outline px-2.5 py-1 transition-colors duration-state-change">Copy HEX</button>
+              </div>
+              <p data-i18n="colors.champagneDesc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Subtle trim highlights, dark-surface metadata, and delicate metallic details.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: TYPOGRAPHY -->
+    <section id="typography" class="reveal-section bg-cream py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="type.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">05 — Typography</span>
+            <h2 data-i18n="type.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Editorial Type System
+            </h2>
+          </div>
+          <p data-i18n="type.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Poised high-contrast serif headlines paired with a clean humanist sans-serif for effortless reading across print and digital touchpoints.
+          </p>
+        </div>
+
+        <!-- Two Font Families -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div class="bg-ivory border border-light-outline p-8 lg:p-10 flex flex-col justify-between gap-8">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <span data-i18n="type.serifLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Primary Headline Serif</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">CORMORANT GARAMOND</span>
+            </div>
+            <div class="flex flex-col gap-4">
+              <p class="font-display text-display-md text-brand-black">Aa Bb Cc Dd Éé</p>
+              <p data-i18n="type.serifSample" class="font-display text-headline-md uppercase tracking-widest text-burgundy">A Timeless Expression</p>
+            </div>
+            <div class="flex flex-wrap gap-4 pt-4 border-t border-light-outline-variant font-display text-title-lg text-light-on-surface-variant">
+              <span class="font-normal">Regular 400</span>
+              <span class="font-medium">Medium 500</span>
+              <span class="font-semibold">SemiBold 600</span>
+              <span class="italic font-normal">Italic 400</span>
+            </div>
+          </div>
+
+          <div class="bg-ivory border border-light-outline p-8 lg:p-10 flex flex-col justify-between gap-8">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <span data-i18n="type.sansLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Secondary Body Sans-Serif</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">LATO</span>
+            </div>
+            <div class="flex flex-col gap-4">
+              <p class="font-body text-headline-lg text-brand-black">Aa Bb Cc Dd 123456</p>
+              <p data-i18n="type.sansSample" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Every pair is proportioned for grace and all-day poise—combining classic silhouettes with refined modern comfort.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-6 pt-4 border-t border-light-outline-variant font-body text-body-md text-light-on-surface-variant">
+              <span class="font-light">Light 300</span>
+              <span class="font-normal">Regular 400</span>
+              <span class="font-bold">Bold 700</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Type Hierarchy & Spacing Guidelines -->
+        <div class="bg-ivory border border-light-outline p-8 lg:p-10">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-light-outline-variant pb-4 mb-6">
+            <span data-i18n="type.hierarchyLabel" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Hierarchy &amp; Spacing Guidelines</span>
+            <span data-i18n="type.spacingNote" class="font-mono text-mono-sm text-light-on-surface-variant">HEADINGS: UPPERCASE +0.05–0.20EM · BODY LINE-HEIGHT: 1.5–1.6</span>
+          </div>
+          <div class="divide-y divide-light-outline-variant">
+            <div class="py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <span class="md:col-span-3 font-mono text-mono-sm text-burgundy">DISPLAY LG · 64/70PX</span>
+              <span class="md:col-span-9 font-display text-display-md uppercase text-brand-black">Elegance in Every Step</span>
+            </div>
+            <div class="py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <span class="md:col-span-3 font-mono text-mono-sm text-burgundy">HEADLINE LG · 36/42PX</span>
+              <span data-i18n="type.h1Sample" class="md:col-span-9 font-headline text-headline-lg uppercase text-brand-black">The Signature Collection</span>
+            </div>
+            <div class="py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <span class="md:col-span-3 font-mono text-mono-sm text-burgundy">TITLE LG · 22/28PX</span>
+              <span data-i18n="type.h2Sample" class="md:col-span-9 font-title text-title-lg uppercase text-brand-black">Stiletto Heels &amp; Classic Pumps</span>
+            </div>
+            <div class="py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <span class="md:col-span-3 font-mono text-mono-sm text-burgundy">BODY LG · 16/26PX</span>
+              <span data-i18n="type.bodySample" class="md:col-span-9 font-body text-body-lg text-light-on-surface-variant">Bound body copy between 45 and 75 characters per line for unhurried editorial reading.</span>
+            </div>
+            <div class="py-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <span class="md:col-span-3 font-mono text-mono-sm text-burgundy">LABEL LG · 13/18PX</span>
+              <span data-i18n="hero.cta" class="md:col-span-9 font-label text-label-lg uppercase text-burgundy">Discover Our Identity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 6: BRAND VOICE -->
+    <section id="voice" class="reveal-section bg-burgundy text-ivory py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-champagne/30 pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="voice.eyebrow" class="font-label text-label-sm uppercase text-cream" data-design-text-token="label-sm">06 — Brand Voice</span>
+            <h2 data-i18n="voice.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-ivory" data-design-text-token="display-md">
+              Feminine &amp; Graceful
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex flex-wrap gap-3">
+            <span data-i18n="voice.char1" class="border border-champagne/50 px-4 py-1.5 font-label text-label-sm uppercase text-cream">Soft</span>
+            <span data-i18n="voice.char2" class="border border-champagne/50 px-4 py-1.5 font-label text-label-sm uppercase text-cream">Feminine</span>
+            <span data-i18n="voice.char3" class="border border-champagne/50 px-4 py-1.5 font-label text-label-sm uppercase text-cream">Elegant</span>
+            <span data-i18n="voice.char4" class="border border-champagne/50 px-4 py-1.5 font-label text-label-sm uppercase text-cream">Friendly</span>
+            <span data-i18n="voice.char5" class="border border-champagne/50 px-4 py-1.5 font-label text-label-sm uppercase text-cream">Sophisticated</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="border border-champagne/30 p-8 lg:p-10 flex flex-col justify-between gap-4">
+            <span data-i18n="voice.msg1Label" class="font-mono text-mono-sm text-cream">CAMPAIGN HEADLINE</span>
+            <p data-i18n="voice.msg1" class="font-display text-headline-lg text-ivory italic">&#34;Step beautifully, feel confidently.&#34;</p>
+          </div>
+          <div class="border border-champagne/30 p-8 lg:p-10 flex flex-col justify-between gap-4">
+            <span data-i18n="voice.msg2Label" class="font-mono text-mono-sm text-cream">EDITORIAL CAPTION</span>
+            <p data-i18n="voice.msg2" class="font-display text-headline-lg text-ivory italic">&#34;A timeless touch of elegance.&#34;</p>
+          </div>
+          <div class="border border-champagne/30 p-8 lg:p-10 flex flex-col justify-between gap-4">
+            <span data-i18n="voice.msg3Label" class="font-mono text-mono-sm text-cream">PACKAGING INSERT</span>
+            <p data-i18n="voice.msg3" class="font-display text-headline-lg text-ivory italic">&#34;Made for your graceful moments.&#34;</p>
+          </div>
+          <div class="border border-champagne/30 p-8 lg:p-10 flex flex-col justify-between gap-4">
+            <span data-i18n="voice.msg4Label" class="font-mono text-mono-sm text-cream">BRAND SIGNATURE</span>
+            <p data-i18n="voice.msg4" class="font-display text-headline-lg text-ivory italic">&#34;Every step tells a story.&#34;</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7: PRODUCT COLLECTION -->
+    <section id="products" class="reveal-section bg-light-surface py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="products.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">07 — Product Collection</span>
+            <h2 data-i18n="products.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Four Signature Silhouettes
+            </h2>
+          </div>
+          <p data-i18n="products.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Classic European proportions refined with modern architectural details—feminine, versatile, and photographed on warm travertine stone with soft directional shadows.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch">
+          <!-- Stiletto Heels -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-cream">
+              <img src="images/product-stiletto-heels.jpg" alt="Sculptural deep burgundy satin stiletto heel on cream travertine marble" class="w-full h-full object-cover transition-transform duration-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="p-6 flex flex-col gap-2">
+              <header>
+                <p data-i18n="products.cat1Eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Evening Poise</p>
+                <h3 data-i18n="products.cat1Title" class="font-title text-title-lg uppercase text-light-on-surface mt-1" data-design-text-token="title-lg">Stiletto Heels</h3>
+              </header>
+              <p data-i18n="products.cat1Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sleek pointed-toe profiles in silk satin, sculpted to lengthen the silhouette with effortless grace.
+              </p>
+            </div>
+          </article>
+
+          <!-- Classic Pumps -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-cream">
+              <img src="images/product-classic-pumps.jpg" alt="Classic warm ivory calfskin leather pumps with champagne gold heel trim" class="w-full h-full object-cover transition-transform duration-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="p-6 flex flex-col gap-2">
+              <header>
+                <p data-i18n="products.cat2Eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Timeless Wardrobe</p>
+                <h3 data-i18n="products.cat2Title" class="font-title text-title-lg uppercase text-light-on-surface mt-1" data-design-text-token="title-lg">Classic Pumps</h3>
+              </header>
+              <p data-i18n="products.cat2Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Supple ivory leather and balanced pitch designed for refined daily wear from morning atelier to evening dinner.
+              </p>
+            </div>
+          </article>
+
+          <!-- Block Heels -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-cream">
+              <img src="images/product-block-heels.jpg" alt="Obsidian black suede block-heel shoe with brushed gold buckle" class="w-full h-full object-cover transition-transform duration-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="p-6 flex flex-col gap-2">
+              <header>
+                <p data-i18n="products.cat3Eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Architectural Ease</p>
+                <h3 data-i18n="products.cat3Title" class="font-title text-title-lg uppercase text-light-on-surface mt-1" data-design-text-token="title-lg">Block Heels</h3>
+              </header>
+              <p data-i18n="products.cat3Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Grounded stability meets velvet suede and subtle brushed gold hardware for confident, unhurried movement.
+              </p>
+            </div>
+          </article>
+
+          <!-- Strappy Heels -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-low border border-light-outline-variant rounded-none flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-cream">
+              <img src="images/product-strappy-heels.jpg" alt="Champagne gold silk strappy heeled sandals on cream marble" class="w-full h-full object-cover transition-transform duration-surface-enter hover:scale-[1.03]">
+            </div>
+            <div class="p-6 flex flex-col gap-2">
+              <header>
+                <p data-i18n="products.cat4Eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">Delicate Framing</p>
+                <h3 data-i18n="products.cat4Title" class="font-title text-title-lg uppercase text-light-on-surface mt-1" data-design-text-token="title-lg">Strappy Heels</h3>
+              </header>
+              <p data-i18n="products.cat4Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Fine champagne silk straps that trace the ankle with understated luminosity and feminine restraint.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8: VISUAL DIRECTION -->
+    <section id="visual-direction" class="reveal-section bg-cream py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="visual.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">08 — Visual Direction</span>
+            <h2 data-i18n="visual.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Editorial Moodboard &amp; Photography
+            </h2>
+          </div>
+          <p data-i18n="visual.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Consistent lighting, tactile materials, and architectural framing ensure every CHRISTÉ photograph feels drawn from the same European fashion house.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="bg-ivory p-2 border border-light-outline-variant">
+              <img src="images/moodboard-satin-travertine.jpg" alt="Burgundy silk satin draped over warm cream travertine marble with gold buckle" class="w-full aspect-[3/4] object-cover">
+            </div>
+            <div class="flex flex-col gap-6">
+              <div class="bg-ivory p-2 border border-light-outline-variant">
+                <img src="images/moodboard-architectural-shadows.jpg" alt="Architectural shadows cast by luxury heels on warm ivory plaster" class="w-full aspect-[4/3] object-cover">
+              </div>
+              <div class="bg-burgundy text-ivory p-6 flex flex-col gap-2">
+                <span data-i18n="visual.materialLabel" class="font-label text-label-sm uppercase text-cream">Material Palette</span>
+                <p data-i18n="visual.materialDesc" class="font-body text-body-md text-cream text-pretty">
+                  Silk satin, honed travertine marble, warm limestone, matte calfskin, and brushed champagne gold hardware.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-ivory border border-light-outline p-8 flex flex-col gap-6">
+            <h3 data-i18n="visual.stdTitle" class="font-title text-title-lg uppercase text-brand-black border-b border-light-outline-variant pb-4" data-design-text-token="title-lg">
+              Photography Standards
+            </h3>
+            <div class="flex flex-col gap-5">
+              <div>
+                <h4 data-i18n="visual.std1Title" class="font-label text-label-lg uppercase text-burgundy mb-1">Lighting &amp; Shadows</h4>
+                <p data-i18n="visual.std1Desc" class="font-body text-body-md text-light-on-surface-variant">Soft directional natural light with gentle, elongated dramatic shadows—never harsh direct flash.</p>
+              </div>
+              <div>
+                <h4 data-i18n="visual.std2Title" class="font-label text-label-lg uppercase text-burgundy mb-1">Backdrops &amp; Surfaces</h4>
+                <p data-i18n="visual.std2Desc" class="font-body text-body-md text-light-on-surface-variant">Burgundy velvet, cream silk, and warm ivory travertine stone to maintain tonal harmony.</p>
+              </div>
+              <div>
+                <h4 data-i18n="visual.std3Title" class="font-label text-label-lg uppercase text-burgundy mb-1">Composition &amp; Framing</h4>
+                <p data-i18n="visual.std3Desc" class="font-body text-body-md text-light-on-surface-variant">Generous negative space, close-up craftsmanship details, and poised editorial silhouettes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 9: PACKAGING DESIGN -->
+    <section id="packaging" class="reveal-section bg-light-surface py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="pack.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">09 — Packaging Design</span>
+            <h2 data-i18n="pack.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              The Unboxing Ritual
+            </h2>
+          </div>
+          <p data-i18n="pack.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Executed in CHRISTÉ&#39;s signature Burgundy, Black, and Cream palette with understated gold foil details, transforming every delivery into a keepsake experience.
+          </p>
+        </div>
+
+        <!-- Packaging Hero Visual -->
+        <div class="bg-cream p-3 border border-light-outline">
+          <img src="images/packaging-flatlay.jpg" alt="CHRISTÉ luxury packaging flat-lay with matte burgundy shoe box, cream dust bag, ivory tissue, black ribbon, and thank-you card" class="w-full aspect-[16/9] object-cover">
+        </div>
+
+        <!-- 6 Packaging Touchpoints -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-burgundy text-ivory p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p1Label" class="font-label text-label-sm uppercase text-cream">01 · Shoe Box</span>
+            <div class="border border-gold/40 py-8 text-center">
+              <span class="font-display text-headline-md uppercase tracking-widest text-gold">CHRISTÉ</span>
+            </div>
+            <p data-i18n="pack.p1Desc" class="font-body text-body-md text-cream">Matte burgundy textured paperboard finished with hot-stamped gold wordmark.</p>
+          </div>
+
+          <div class="bg-cream border border-light-outline p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p2Label" class="font-label text-label-sm uppercase text-burgundy">02 · Dust Bag</span>
+            <div class="border border-light-outline-variant bg-ivory py-6 flex items-center justify-center">
+              <span class="font-display text-headline-lg text-burgundy">CÉ</span>
+            </div>
+            <p data-i18n="pack.p2Desc" class="font-body text-body-md text-light-on-surface-variant">Breathable cream cotton-linen drawstring pouch stamped with the C + É monogram.</p>
+          </div>
+
+          <div class="bg-brand-black text-ivory p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p3Label" class="font-label text-label-sm uppercase text-cream">03 · Shopping Bag</span>
+            <div class="border border-champagne/30 py-8 text-center">
+              <span class="font-display text-headline-md uppercase tracking-widest text-ivory">CHRISTÉ</span>
+            </div>
+            <p data-i18n="pack.p3Desc" class="font-body text-body-md text-cream">Heavyweight matte black laminated carrier with burgundy grosgrain ribbon handles.</p>
+          </div>
+
+          <div class="bg-ivory border border-light-outline p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p4Label" class="font-label text-label-sm uppercase text-burgundy">04 · Thank You Card</span>
+            <p data-i18n="voice.msg4" class="font-display text-title-lg italic text-brand-black text-center py-4">&#34;Every step tells a story.&#34;</p>
+            <p data-i18n="pack.p4Desc" class="font-body text-body-md text-light-on-surface-variant text-balance">350gsm ivory cotton card with blind-debossed border and handwritten atelier note.</p>
+          </div>
+
+          <div class="bg-ivory border border-light-outline p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p5Label" class="font-label text-label-sm uppercase text-burgundy">05 · Product Label</span>
+            <div class="border border-light-outline bg-cream/60 p-4 flex items-center justify-between">
+              <span class="font-display text-title-lg uppercase tracking-widest text-brand-black">CHRISTÉ</span>
+              <span class="font-mono text-mono-sm text-burgundy">EU 38 · SATIN</span>
+            </div>
+            <p data-i18n="pack.p5Desc" class="font-body text-body-md text-light-on-surface-variant">Minimalist cream box-end &amp; hangtag label detailing silhouette, material, and sizing.</p>
+          </div>
+
+          <div class="bg-ivory border border-light-outline p-8 flex flex-col justify-between gap-6">
+            <span data-i18n="pack.p6Label" class="font-label text-label-sm uppercase text-burgundy">06 · Tissue Paper</span>
+            <div class="border border-light-outline-variant bg-cream/30 py-6 text-center">
+              <span class="font-display text-title-lg tracking-widest text-light-on-surface-variant/60">CÉ · CÉ · CÉ</span>
+            </div>
+            <p data-i18n="pack.p6Desc" class="font-body text-body-md text-light-on-surface-variant">Acid-free ivory tissue watermarked with a subtle repeating monogram and gold seal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 10: BRAND APPLICATION -->
+    <section id="applications" class="reveal-section bg-cream py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-light-outline pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="app.eyebrow" class="font-label text-label-sm uppercase text-burgundy" data-design-text-token="label-sm">10 — Brand Application</span>
+            <h2 data-i18n="app.title" class="font-display text-display-md-mobile md:text-display-md uppercase text-light-on-surface" data-design-text-token="display-md">
+              Identity Across Touchpoints
+            </h2>
+          </div>
+          <p data-i18n="app.intro" class="lg:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Consistent typography, color restraint, and editorial framing across digital feeds, stationery, retail bags, and seasonal campaigns.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Instagram Feed + Promotional Post -->
+          <div class="lg:col-span-6 bg-ivory border border-light-outline p-8 flex flex-col gap-6">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <span data-i18n="app.igLabel" class="font-label text-label-sm uppercase text-burgundy">Instagram Feed &amp; Editorial Post</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">@CHRISTE.OFFICIAL</span>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <img src="images/product-stiletto-heels.jpg" alt="Instagram feed tile 1" class="aspect-square object-cover">
+              <div class="aspect-square bg-burgundy text-ivory p-3 flex items-center justify-center text-center">
+                <span data-i18n="voice.msg2" class="font-display text-body-md italic">&#34;A timeless touch of elegance.&#34;</span>
+              </div>
+              <img src="images/product-classic-pumps.jpg" alt="Instagram feed tile 3" class="aspect-square object-cover">
+              <img src="images/moodboard-satin-travertine.jpg" alt="Instagram feed tile 4" class="aspect-square object-cover">
+              <img src="images/product-strappy-heels.jpg" alt="Instagram feed tile 5" class="aspect-square object-cover">
+              <div class="aspect-square bg-cream border border-light-outline-variant p-3 flex items-center justify-center text-center">
+                <span class="font-display text-title-lg uppercase tracking-widest text-brand-black">CÉ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campaign Advertisement -->
+          <div class="lg:col-span-6 bg-ivory border border-light-outline p-8 flex flex-col gap-6">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+              <span data-i18n="app.campaignLabel" class="font-label text-label-sm uppercase text-burgundy">Campaign Advertisement</span>
+              <span data-i18n="app.campaignTag" class="font-mono text-mono-sm text-light-on-surface-variant">PRINT &amp; DIGITAL</span>
+            </div>
+            <div class="relative overflow-hidden">
+              <img src="images/campaign-courtyard.jpg" alt="CHRISTÉ campaign advertisement in sunlit courtyard" class="w-full aspect-[4/3] object-cover">
+              <div class="absolute inset-0 bg-brand-black/30 flex flex-col justify-between p-6 text-ivory">
+                <span class="font-display text-title-lg uppercase tracking-widest">CHRISTÉ</span>
+                <div>
+                  <p data-i18n="voice.msg1" class="font-display text-headline-md italic">&#34;Step beautifully, feel confidently.&#34;</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Card & Website Branding -->
+          <div class="lg:col-span-6 bg-ivory border border-light-outline p-8 flex flex-col gap-6">
+            <span data-i18n="app.cardLabel" class="font-label text-label-sm uppercase text-burgundy">Business Card &amp; Stationery</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-burgundy text-ivory p-6 aspect-[1.75/1] flex flex-col justify-between">
+                <span class="font-display text-title-lg uppercase tracking-widest text-gold">CHRISTÉ</span>
+                <span class="font-label text-label-sm uppercase text-cream">Elegance in Every Step</span>
+              </div>
+              <div class="bg-cream border border-light-outline p-6 aspect-[1.75/1] flex flex-col justify-between">
+                <span class="font-display text-title-lg text-burgundy">CÉ</span>
+                <div class="font-body text-body-md text-light-on-surface">
+                  <p class="font-bold">Atelier Jakarta</p>
+                  <p data-i18n="app.cardSub" class="text-light-on-surface-variant">Indonesian Luxury Footwear</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Website Branding & Retail Touchpoints -->
+          <div class="lg:col-span-6 bg-ivory border border-light-outline p-8 flex flex-col gap-6">
+            <span data-i18n="app.webLabel" class="font-label text-label-sm uppercase text-burgundy">Website &amp; Retail Consistency</span>
+            <div class="border border-light-outline bg-cream/50 p-6 flex flex-col gap-4">
+              <div class="flex items-center justify-between border-b border-light-outline pb-3">
+                <span class="font-display text-title-lg uppercase tracking-widest text-brand-black">CHRISTÉ</span>
+                <span data-i18n="app.webNav" class="font-label text-label-sm uppercase text-burgundy">Collection · Atelier · Identity</span>
+              </div>
+              <p data-i18n="app.webDesc" class="font-body text-body-md text-light-on-surface-variant">
+                Every digital and physical surface—from website headers and product hangtags to shopping bags—upholds identical serif proportions, generous ivory margins, and burgundy-gold accents.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 11: CONTACT -->
+    <footer id="contact" class="bg-burgundy text-ivory py-24 lg:py-32">
+      <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center flex flex-col items-center gap-8">
+        <div class="border border-gold/50 w-16 h-16 flex items-center justify-center">
+          <span class="font-display text-headline-md text-gold">CÉ</span>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg uppercase tracking-widest text-ivory" data-design-text-token="display-lg">
+            CHRISTÉ
+          </h2>
+          <p class="font-display text-headline-md italic text-cream" data-design-text-token="headline-md">
+            &#34;Elegance in Every Step.&#34;
+          </p>
+          <p id="footer-tagline-id" class="hidden font-body text-body-md italic text-champagne">
+            &#34;Keanggunan dalam Setiap Langkah.&#34;
+          </p>
+        </div>
+
+        <div class="w-16 h-px bg-champagne/40"></div>
+
+        <div class="flex flex-col gap-2 font-body text-body-lg text-cream">
+          <p data-i18n="contact.line1">Women&#39;s Footwear Brand.</p>
+          <p data-i18n="contact.line2">Local Indonesian Brand.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-8 pt-4 font-label text-label-lg uppercase text-cream">
+          <span data-i18n="contact.website">Official Website: Coming Soon</span>
+          <span class="hidden sm:inline text-cream/40">·</span>
+          <span data-i18n="contact.instagram">Instagram: Coming Soon</span>
+          <span class="hidden sm:inline text-cream/40">·</span>
+          <span data-i18n="contact.email">Email: Coming Soon</span>
+        </div>
+
+        <p data-i18n="contact.copyright" class="font-mono text-mono-sm text-cream/70 pt-8">
+          © CHRISTÉ BRAND IDENTITY GUIDELINES
+        </p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Subtle Copy Confirmation Toast -->
+  <div id="copy-toast" class="hidden fixed bottom-6 right-6 z-50 bg-brand-black text-ivory border border-gold px-5 py-3 font-mono text-mono-sm">
+    HEX copied to clipboard
+  </div>
+
+  <script>
+    (function () {
+      var translations = {
+        en: {
+          'nav.home': 'Home',
+          'nav.about': 'About',
+          'nav.identity': 'Identity',
+          'nav.colors': 'Color Palette',
+          'nav.typography': 'Typography',
+          'nav.products': 'Products',
+          'nav.packaging': 'Packaging',
+          'nav.contact': 'Contact',
+          'hero.eyebrow': 'Brand Identity Manual',
+          'hero.subtitle': 'A timeless expression of feminine elegance.',
+          'hero.cta': 'Discover Our Identity',
+          'hero.house': "Women's Footwear House",
+          'hero.origin': 'EST. INDONESIA',
+          'hero.badge': 'Old Money Luxury Aesthetic',
+          'about.caption': 'Indonesian Craftsmanship · European Sensibility',
+          'about.eyebrow': '02 — About CHRISTÉ',
+          'about.title': 'Quiet Confidence, Enduring Craft',
+          'about.overview': "CHRISTÉ is an Indonesian women's footwear brand that combines timeless elegance with modern femininity.",
+          'about.philosophyLabel': 'Brand Philosophy',
+          'about.philosophy': '"Elegance is not simply about appearance, but about confidence, individuality, and the way a woman carries herself."',
+          'about.visionTitle': 'Our Vision',
+          'about.visionBody': 'To become a recognized Indonesian footwear brand known for elegant designs, quality, and timeless fashion.',
+          'about.missionTitle': 'Our Mission',
+          'about.missionBody': 'To create elegant, versatile, and high-quality heels that empower women to feel confident in every occasion.',
+          'about.valuesLabel': 'Five Core Brand Values',
+          'about.val1': 'Elegance',
+          'about.val2': 'Quality',
+          'about.val3': 'Confidence',
+          'about.val4': 'Timelessness',
+          'about.val5': 'Femininity',
+          'identity.eyebrow': '03 — Brand Identity',
+          'identity.title': 'Wordmark & Monogram System',
+          'identity.intro': 'Set in classic uppercase serif proportions with measured letter spacing, the CHRISTÉ wordmark and C + É monogram avoid excessive ornament in favor of architectural clarity.',
+          'identity.wordmarkLabel': 'Primary Wordmark',
+          'identity.wordmarkDesc': 'The primary wordmark anchors all flagship digital surfaces, editorial headers, shoe boxes, and campaign lockups. The acute accent on É honors European heritage and must never be omitted.',
+          'identity.monogramLabel': 'Secondary Monogram',
+          'identity.monogramDesc': 'Combines C and É in a balanced, interlocking composition framed by a fine hairline ring. Used on dust bags, shoe insoles, tissue seals, and social avatars.',
+          'identity.variationsLabel': 'Approved Color Variations',
+          'identity.var1': 'Primary Print & Web',
+          'identity.var2': 'Dark Editorial & Bags',
+          'identity.var3': 'Dust Bags & Stationery',
+          'identity.var4': 'Foil Stamping & Boxes',
+          'identity.clearSpaceLabel': 'Clear Space & Minimum Size',
+          'identity.clearSpaceDesc': 'Maintain a minimum clear space equal to the cap-height of the letter C (x) on all four sides.',
+          'identity.wordmarkMin': 'Wordmark Min',
+          'identity.monogramMin': 'Monogram Min',
+          'identity.correctTitle': 'Correct Usage',
+          'identity.do1': 'Use approved solid brand grounds: Ivory, Cream, Burgundy, or Black.',
+          'identity.do2': 'Preserve the acute accent on the final É in every application.',
+          'identity.do3': 'Respect clear space and minimum size thresholds across print and digital.',
+          'identity.do4': 'Use gold foil exclusively on dark burgundy or obsidian packaging surfaces.',
+          'identity.incorrectTitle': 'Incorrect Usage',
+          'identity.dont1': 'Never stretch, condense, or distort the wordmark proportions.',
+          'identity.dont2': 'Never apply drop shadows, outer glows, gradients, or outlines.',
+          'identity.dont3': 'Never place the logo over busy photography without clean negative space.',
+          'identity.dont4': 'Never substitute the serif typeface or drop the É accent mark.',
+          'colors.eyebrow': '04 — Color Palette',
+          'colors.title': 'Six Signature Tones',
+          'colors.intro': 'Ivory and cream establish luminous negative space; burgundy and black anchor authority; gold and champagne are reserved strictly for refined details. Click any HEX code to copy.',
+          'colors.primary': 'Primary Color',
+          'colors.secondary': 'Secondary Color',
+          'colors.accent': 'Accent Color',
+          'colors.copy': 'Copy HEX',
+          'colors.burgundyDesc': 'Hero anchors, signature packaging boxes, primary CTAs, and editorial accents.',
+          'colors.blackDesc': 'Primary typography, crisp contrast, grosgrain ribbons, and structural borders.',
+          'colors.ivoryDesc': 'Dominant page canvas, generous whitespace, tissue paper, and stationery grounds.',
+          'colors.creamDesc': 'Alternating editorial sections, cotton dust bags, and soft product backdrops.',
+          'colors.goldDesc': 'Sparing luxury accents, foil-stamped wordmarks, monogram rings, and hardware.',
+          'colors.champagneDesc': 'Subtle trim highlights, dark-surface metadata, and delicate metallic details.',
+          'type.eyebrow': '05 — Typography',
+          'type.title': 'Editorial Type System',
+          'type.intro': 'Poised high-contrast serif headlines paired with a clean humanist sans-serif for effortless reading across print and digital touchpoints.',
+          'type.serifLabel': 'Primary Headline Serif',
+          'type.serifSample': 'A Timeless Expression',
+          'type.sansLabel': 'Secondary Body Sans-Serif',
+          'type.sansSample': 'Every pair is proportioned for grace and all-day poise—combining classic silhouettes with refined modern comfort.',
+          'type.hierarchyLabel': 'Hierarchy & Spacing Guidelines',
+          'type.spacingNote': 'HEADINGS: UPPERCASE +0.05–0.20EM · BODY LINE-HEIGHT: 1.5–1.6',
+          'type.h1Sample': 'The Signature Collection',
+          'type.h2Sample': 'Stiletto Heels & Classic Pumps',
+          'type.bodySample': 'Bound body copy between 45 and 75 characters per line for unhurried editorial reading.',
+          'voice.eyebrow': '06 — Brand Voice',
+          'voice.title': 'Feminine & Graceful',
+          'voice.char1': 'Soft',
+          'voice.char2': 'Feminine',
+          'voice.char3': 'Elegant',
+          'voice.char4': 'Friendly',
+          'voice.char5': 'Sophisticated',
+          'voice.msg1Label': 'CAMPAIGN HEADLINE',
+          'voice.msg1': '"Step beautifully, feel confidently."',
+          'voice.msg2Label': 'EDITORIAL CAPTION',
+          'voice.msg2': '"A timeless touch of elegance."',
+          'voice.msg3Label': 'PACKAGING INSERT',
+          'voice.msg3': '"Made for your graceful moments."',
+          'voice.msg4Label': 'BRAND SIGNATURE',
+          'voice.msg4': '"Every step tells a story."',
+          'products.eyebrow': '07 — Product Collection',
+          'products.title': 'Four Signature Silhouettes',
+          'products.intro': 'Classic European proportions refined with modern architectural details—feminine, versatile, and photographed on warm travertine stone with soft directional shadows.',
+          'products.cat1Eyebrow': 'Evening Poise',
+          'products.cat1Title': 'Stiletto Heels',
+          'products.cat1Desc': 'Sleek pointed-toe profiles in silk satin, sculpted to lengthen the silhouette with effortless grace.',
+          'products.cat2Eyebrow': 'Timeless Wardrobe',
+          'products.cat2Title': 'Classic Pumps',
+          'products.cat2Desc': 'Supple ivory leather and balanced pitch designed for refined daily wear from morning atelier to evening dinner.',
+          'products.cat3Eyebrow': 'Architectural Ease',
+          'products.cat3Title': 'Block Heels',
+          'products.cat3Desc': 'Grounded stability meets velvet suede and subtle brushed gold hardware for confident, unhurried movement.',
+          'products.cat4Eyebrow': 'Delicate Framing',
+          'products.cat4Title': 'Strappy Heels',
+          'products.cat4Desc': 'Fine champagne silk straps that trace the ankle with understated luminosity and feminine restraint.',
+          'visual.eyebrow': '08 — Visual Direction',
+          'visual.title': 'Editorial Moodboard & Photography',
+          'visual.intro': 'Consistent lighting, tactile materials, and architectural framing ensure every CHRISTÉ photograph feels drawn from the same European fashion house.',
+          'visual.materialLabel': 'Material Palette',
+          'visual.materialDesc': 'Silk satin, honed travertine marble, warm limestone, matte calfskin, and brushed champagne gold hardware.',
+          'visual.stdTitle': 'Photography Standards',
+          'visual.std1Title': 'Lighting & Shadows',
+          'visual.std1Desc': 'Soft directional natural light with gentle, elongated dramatic shadows—never harsh direct flash.',
+          'visual.std2Title': 'Backdrops & Surfaces',
+          'visual.std2Desc': 'Burgundy velvet, cream silk, and warm ivory travertine stone to maintain tonal harmony.',
+          'visual.std3Title': 'Composition & Framing',
+          'visual.std3Desc': 'Generous negative space, close-up craftsmanship details, and poised editorial silhouettes.',
+          'pack.eyebrow': '09 — Packaging Design',
+          'pack.title': 'The Unboxing Ritual',
+          'pack.intro': "Executed in CHRISTÉ's signature Burgundy, Black, and Cream palette with understated gold foil details, transforming every delivery into a keepsake experience.",
+          'pack.p1Label': '01 · Shoe Box',
+          'pack.p1Desc': 'Matte burgundy textured paperboard finished with hot-stamped gold wordmark.',
+          'pack.p2Label': '02 · Dust Bag',
+          'pack.p2Desc': 'Breathable cream cotton-linen drawstring pouch stamped with the C + É monogram.',
+          'pack.p3Label': '03 · Shopping Bag',
+          'pack.p3Desc': 'Heavyweight matte black laminated carrier with burgundy grosgrain ribbon handles.',
+          'pack.p4Label': '04 · Thank You Card',
+          'pack.p4Desc': '350gsm ivory cotton card with blind-debossed border and handwritten atelier note.',
+          'pack.p5Label': '05 · Product Label',
+          'pack.p5Desc': 'Minimalist cream box-end & hangtag label detailing silhouette, material, and sizing.',
+          'pack.p6Label': '06 · Tissue Paper',
+          'pack.p6Desc': 'Acid-free ivory tissue watermarked with a subtle repeating monogram and gold seal.',
+          'app.eyebrow': '10 — Brand Application',
+          'app.title': 'Identity Across Touchpoints',
+          'app.intro': 'Consistent typography, color restraint, and editorial framing across digital feeds, stationery, retail bags, and seasonal campaigns.',
+          'app.igLabel': 'Instagram Feed & Editorial Post',
+          'app.campaignLabel': 'Campaign Advertisement',
+          'app.campaignTag': 'PRINT & DIGITAL',
+          'app.cardLabel': 'Business Card & Stationery',
+          'app.cardSub': 'Indonesian Luxury Footwear',
+          'app.webLabel': 'Website & Retail Consistency',
+          'app.webNav': 'Collection · Atelier · Identity',
+          'app.webDesc': 'Every digital and physical surface—from website headers and product hangtags to shopping bags—upholds identical serif proportions, generous ivory margins, and burgundy-gold accents.',
+          'contact.line1': "Women's Footwear Brand.",
+          'contact.line2': 'Local Indonesian Brand.',
+          'contact.website': 'Official Website: Coming Soon',
+          'contact.instagram': 'Instagram: Coming Soon',
+          'contact.email': 'Email: Coming Soon',
+          'contact.copyright': '© CHRISTÉ BRAND IDENTITY GUIDELINES'
+        },
+        id: {
+          'nav.home': 'Beranda',
+          'nav.about': 'Tentang Kami',
+          'nav.identity': 'Identitas Brand',
+          'nav.colors': 'Palet Warna',
+          'nav.typography': 'Tipografi',
+          'nav.products': 'Produk',
+          'nav.packaging': 'Kemasan',
+          'nav.contact': 'Kontak',
+          'hero.eyebrow': 'Panduan Identitas Brand',
+          'hero.subtitle': 'Ekspresi keanggunan feminin yang tak lekang oleh waktu.',
+          'hero.cta': 'Jelajahi Identitas Kami',
+          'hero.house': 'Rumah Mode Sepatu Wanita',
+          'hero.origin': 'LAHIR DI INDONESIA',
+          'hero.badge': 'Estetika Kemewahan Klasik',
+          'about.caption': 'Keahlian Lokal Indonesia · Sentuhan Klasik Eropa',
+          'about.eyebrow': '02 — Tentang CHRISTÉ',
+          'about.title': 'Kepercayaan Diri yang Tenang, Karya Abadi',
+          'about.overview': 'CHRISTÉ adalah brand sepatu wanita lokal Indonesia yang memadukan keanggunan klasik dengan sentuhan feminin modern.',
+          'about.philosophyLabel': 'Filosofi Brand',
+          'about.philosophy': '"Keanggunan bukan sekadar tentang penampilan, tetapi juga tentang kepercayaan diri, karakter, dan bagaimana seorang wanita membawa dirinya."',
+          'about.visionTitle': 'Visi Kami',
+          'about.visionBody': 'Menjadi brand alas kaki lokal Indonesia yang dikenal melalui desain elegan, kualitas, dan gaya yang tak lekang oleh waktu.',
+          'about.missionTitle': 'Misi Kami',
+          'about.missionBody': 'Menghadirkan heels yang elegan, serbaguna, dan berkualitas untuk mendukung wanita agar tampil percaya diri dalam setiap kesempatan.',
+          'about.valuesLabel': 'Lima Nilai Utama Brand',
+          'about.val1': 'Keanggunan',
+          'about.val2': 'Kualitas',
+          'about.val3': 'Kepercayaan Diri',
+          'about.val4': 'Tak Lekang oleh Waktu',
+          'about.val5': 'Feminitas',
+          'identity.eyebrow': '03 — Identitas Brand',
+          'identity.title': 'Sistem Wordmark & Monogram',
+          'identity.intro': 'Dirancang dengan proporsi serif kapital klasik dan jarak huruf yang terukur, wordmark CHRISTÉ serta monogram C + É mengedepankan kejernihan arsitektural tanpa ornamen berlebih.',
+          'identity.wordmarkLabel': 'Wordmark Utama',
+          'identity.wordmarkDesc': 'Wordmark utama menjadi jangkar seluruh tampilan digital, tajuk editorial, kotak sepatu, dan kampanye. Aksen tirus pada huruf É adalah ciri khas warisan desain yang tidak boleh dihilangkan.',
+          'identity.monogramLabel': 'Monogram Sekunder',
+          'identity.monogramDesc': 'Memadukan huruf C dan É dalam komposisi seimbang yang dibingkai garis tipis. Digunakan pada kantong pelindung sepatu, sol dalam, segel tisu, dan foto profil media sosial.',
+          'identity.variationsLabel': 'Variasi Warna Resmi',
+          'identity.var1': 'Cetak & Web Utama',
+          'identity.var2': 'Editorial Gelap & Tas',
+          'identity.var3': 'Kantong Sepatu & Alat Tulis',
+          'identity.var4': 'Foil Emas & Kotak Sepatu',
+          'identity.clearSpaceLabel': 'Ruang Kosong & Ukuran Minimum',
+          'identity.clearSpaceDesc': 'Jaga ruang kosong minimum selebar tinggi huruf kapital C (x) di keempat sisi logo.',
+          'identity.wordmarkMin': 'Min. Wordmark',
+          'identity.monogramMin': 'Min. Monogram',
+          'identity.correctTitle': 'Penggunaan yang Tepat',
+          'identity.do1': 'Gunakan latar warna resmi: Ivory, Cream, Burgundy, atau Hitam.',
+          'identity.do2': 'Pertahankan tanda aksen pada huruf É di setiap penerapan.',
+          'identity.do3': 'Patuhi batas ruang kosong dan ukuran minimum di media cetak maupun digital.',
+          'identity.do4': 'Gunakan foil emas khusus pada permukaan kemasan burgundy gelap atau hitam.',
+          'identity.incorrectTitle': 'Penggunaan yang Dilarang',
+          'identity.dont1': 'Jangan menarik, memadatkan, atau mengubah proporsi wordmark.',
+          'identity.dont2': 'Jangan menambahkan bayangan, pendaran cahaya, gradasi, atau garis tepi.',
+          'identity.dont3': 'Jangan menempatkan logo di atas foto ramai tanpa ruang kosong yang bersih.',
+          'identity.dont4': 'Jangan mengganti jenis huruf serif atau menghapus tanda aksen É.',
+          'colors.eyebrow': '04 — Palet Warna',
+          'colors.title': 'Enam Warna Khas',
+          'colors.intro': 'Ivory dan cream menciptakan ruang bernapas yang lembut; burgundy dan hitam menegaskan karakter; emas dan champagne digunakan secara hemat untuk detail mewah. Klik kode HEX untuk menyalin.',
+          'colors.primary': 'Warna Utama',
+          'colors.secondary': 'Warna Sekunder',
+          'colors.accent': 'Warna Aksen',
+          'colors.copy': 'Salin HEX',
+          'colors.burgundyDesc': 'Jangkar halaman utama, kotak sepatu khas, tombol aksi utama, dan aksen editorial.',
+          'colors.blackDesc': 'Tipografi utama, kontras tegas, pita grosgrain, dan garis pembatas struktural.',
+          'colors.ivoryDesc': 'Kanvas halaman dominan, ruang putih yang lega, kertas tisu, dan alat tulis resmi.',
+          'colors.creamDesc': 'Seksi editorial bergantian, kantong pelindung katun, dan latar foto produk yang hangat.',
+          'colors.goldDesc': 'Aksen kemewahan secukupnya, wordmark foil, cincin monogram, dan detail logam.',
+          'colors.champagneDesc': 'Sorotan tepi yang halus, metadata pada latar gelap, dan sentuhan metalik lembut.',
+          'type.eyebrow': '05 — Tipografi',
+          'type.title': 'Sistem Tipografi Editorial',
+          'type.intro': 'Memadukan tajuk serif berkontras tinggi yang anggun dengan sans-serif modern yang bersih agar nyaman dibaca di media cetak maupun digital.',
+          'type.serifLabel': 'Serif Utama untuk Tajuk',
+          'type.serifSample': 'Ekspresi Abadi',
+          'type.sansLabel': 'Sans-Serif Sekunder untuk Teks',
+          'type.sansSample': 'Setiap pasang dirancang dengan proporsi anggun dan kenyamanan sepanjang hari—memadukan siluet klasik dengan sentuhan modern.',
+          'type.hierarchyLabel': 'Hierarki & Panduan Jarak',
+          'type.spacingNote': 'TAJUK: KAPITAL +0.05–0.20EM · TINGGI BARIS TEKS: 1.5–1.6',
+          'type.h1Sample': 'Koleksi Ikonik',
+          'type.h2Sample': 'Heels Stiletto & Pumps Klasik',
+          'type.bodySample': 'Batasi panjang baris teks antara 45 hingga 75 karakter agar pengalaman membaca tetap nyaman.',
+          'voice.eyebrow': '06 — Suara Brand',
+          'voice.title': 'Feminin dan Anggun',
+          'voice.char1': 'Lembut',
+          'voice.char2': 'Feminin',
+          'voice.char3': 'Elegan',
+          'voice.char4': 'Ramah',
+          'voice.char5': 'Berkelas',
+          'voice.msg1Label': 'TAJUK KAMPANYE',
+          'voice.msg1': '"Melangkah indah, merasa percaya diri."',
+          'voice.msg2Label': 'TAKARIR EDITORIAL',
+          'voice.msg2': '"Sentuhan keanggunan yang abadi."',
+          'voice.msg3Label': 'KARTU DALAM KEMASAN',
+          'voice.msg3': '"Diciptakan untuk momen anggun Anda."',
+          'voice.msg4Label': 'TANDA TANGAN BRAND',
+          'voice.msg4': '"Setiap langkah menyimpan cerita."',
+          'products.eyebrow': '07 — Koleksi Produk',
+          'products.title': 'Empat Siluet Khas',
+          'products.intro': 'Proporsi klasik Eropa yang disempurnakan dengan detail arsitektural modern—feminin, serbaguna, dan difoto di atas batu travertine hangat dengan bayangan lembut.',
+          'products.cat1Eyebrow': 'Pesona Malam',
+          'products.cat1Title': 'Heels Stiletto',
+          'products.cat1Desc': 'Siluet ujung lancip berbahan satin sutra yang dirancang untuk memperpanjang garis kaki dengan anggun.',
+          'products.cat2Eyebrow': 'Koleksi Abadi',
+          'products.cat2Title': 'Pumps Klasik',
+          'products.cat2Desc': 'Kulit lembut berwarna ivory dengan kemiringan seimbang untuk menemani aktivitas dari pagi hingga makan malam.',
+          'products.cat3Eyebrow': 'Kenyamanan Arsitektural',
+          'products.cat3Title': 'Heels Hak Tebal',
+          'products.cat3Desc': 'Stabilitas hak kokoh berpadu dengan bahan suede beludru dan gesper emas lembut untuk langkah mantap.',
+          'products.cat4Eyebrow': 'Bingkai Halus',
+          'products.cat4Title': 'Heels Bertali',
+          'products.cat4Desc': 'Tali sutra champagne halus yang membingkai pergelangan kaki dengan kilau lembut dan feminitas terukur.',
+          'visual.eyebrow': '08 — Arahan Visual',
+          'visual.title': 'Moodboard & Fotografi Editorial',
+          'visual.intro': 'Pencahayaan yang konsisten, material bertekstur, dan komposisi arsitektural memastikan setiap foto CHRISTÉ mencerminkan rumah mode berkelas.',
+          'visual.materialLabel': 'Palet Material',
+          'visual.materialDesc': 'Satin sutra, marmer travertine, batu kapur hangat, kulit matte, dan aksen logam champagne gold.',
+          'visual.stdTitle': 'Standar Fotografi',
+          'visual.std1Title': 'Pencahayaan & Bayangan',
+          'visual.std1Desc': 'Cahaya alami terarah yang lembut dengan bayangan memanjang yang dramatis—hindari kilat lampu keras.',
+          'visual.std2Title': 'Latar & Permukaan',
+          'visual.std2Desc': 'Beludru burgundy, sutra cream, dan batu travertine ivory hangat untuk menjaga harmoni warna.',
+          'visual.std3Title': 'Komposisi & Pembingkaian',
+          'visual.std3Desc': 'Ruang kosong yang lega, detail kerajinan jarak dekat, dan siluet editorial yang tenang.',
+          'pack.eyebrow': '09 — Desain Kemasan',
+          'pack.title': 'Ritual Membuka Kemasan',
+          'pack.intro': 'Dirancang dalam perpaduan khas Burgundy, Hitam, dan Cream dengan sentuhan foil emas, menjadikan setiap pengiriman sebuah kenangan istimewa.',
+          'pack.p1Label': '01 · Kotak Sepatu',
+          'pack.p1Desc': 'Karton bertekstur burgundy matte dengan logo CHRISTÉ cetak foil emas.',
+          'pack.p2Label': '02 · Kantong Pelindung Sepatu',
+          'pack.p2Desc': 'Kantong serut katun-linen berwarna cream dengan cap monogram C + É.',
+          'pack.p3Label': '03 · Tas Belanja',
+          'pack.p3Desc': 'Tas kertas hitam matte tebal dengan pegangan pita grosgrain burgundy.',
+          'pack.p4Label': '04 · Kartu Ucapan',
+          'pack.p4Desc': 'Kartu katun ivory 350gsm dengan bingkai emboss halus dan pesan personal.',
+          'pack.p5Label': '05 · Label Produk',
+          'pack.p5Desc': 'Label kotak dan tag gantung cream minimalis berisi detail siluet, bahan, dan ukuran.',
+          'pack.p6Label': '06 · Kertas Tisu',
+          'pack.p6Desc': 'Kertas tisu ivory bebas asam bermotif monogram tipis dengan segel emas.',
+          'app.eyebrow': '10 — Penerapan Brand',
+          'app.title': 'Identitas di Berbagai Media',
+          'app.intro': 'Tipografi yang konsisten, penggunaan warna yang terukur, dan pembingkaian editorial di media sosial, alat tulis, tas ritel, hingga kampanye.',
+          'app.igLabel': 'Feed Instagram & Unggahan Editorial',
+          'app.campaignLabel': 'Iklan Kampanye',
+          'app.campaignTag': 'CETAK & DIGITAL',
+          'app.cardLabel': 'Kartu Nama & Alat Tulis',
+          'app.cardSub': 'Alas Kaki Mewah Indonesia',
+          'app.webLabel': 'Konsistensi Situs & Ritel',
+          'app.webNav': 'Koleksi · Atelier · Identitas',
+          'app.webDesc': 'Setiap titik sentuh digital dan fisik—dari tajuk situs web, label produk, hingga tas belanja—menjaga proporsi serif, margin ivory yang lega, dan aksen burgundy-emas.',
+          'contact.line1': 'Brand Sepatu Wanita.',
+          'contact.line2': 'Brand Lokal Indonesia.',
+          'contact.website': 'Situs Resmi: Segera Hadir',
+          'contact.instagram': 'Instagram: Segera Hadir',
+          'contact.email': 'Email: Segera Hadir',
+          'contact.copyright': '© PANDUAN IDENTITAS BRAND CHRISTÉ'
+        }
+      };
+
+      var currentLang = 'en';
+      var langButtons = document.querySelectorAll('.lang-btn');
+      var heroTaglineId = document.getElementById('hero-tagline-id');
+      var footerTaglineId = document.getElementById('footer-tagline-id');
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.setAttribute('lang', lang);
+        var dict = translations[lang] || translations.en;
+        var nodes = document.querySelectorAll('[data-i18n]');
+        nodes.forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+        if (heroTaglineId) {
+          heroTaglineId.classList.toggle('hidden', lang !== 'id');
+        }
+        if (footerTaglineId) {
+          footerTaglineId.classList.toggle('hidden', lang !== 'id');
+        }
+        langButtons.forEach(function (btn) {
+          var isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('text-burgundy', isActive);
+          btn.classList.toggle('underline', isActive);
+          btn.classList.toggle('underline-offset-4', isActive);
+          btn.classList.toggle('text-light-on-surface-variant', !isActive);
+        });
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetLang = btn.getAttribute('data-lang-btn');
+          if (targetLang && targetLang !== currentLang) {
+            applyLanguage(targetLang);
+          }
+        });
+      });
+
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var links = menu.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var copyButtons = document.querySelectorAll('.copy-hex-btn');
+      var toast = document.getElementById('copy-toast');
+      var toastTimer;
+      copyButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var hex = btn.getAttribute('data-copy-hex');
+          if (navigator.clipboard && hex) {
+            navigator.clipboard.writeText(hex).catch(function () {});
+          }
+          if (toast) {
+            toast.textContent = currentLang === 'id' ? (hex + ' disalin') : (hex + ' copied');
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+              toast.classList.add('hidden');
+            }, 1800);
+          }
+        });
+      });
+
+      var sections = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        sections.forEach(function (sec) {
+          observer.observe(sec);
+        });
+      } else {
+        sections.forEach(function (sec) {
+          sec.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
