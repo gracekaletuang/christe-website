@@ -1052,6 +1052,10 @@ select {
           user-select: none;
 }
 
+.scroll-mt-20 {
+  scroll-margin-top: 5rem;
+}
+
 .grid-cols-1 {
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
@@ -1904,6 +1908,21 @@ select {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+@media (max-width: 359px) {
+  .max-\[359px\]\:gap-2 {
+    gap: 0.5rem;
+  }
+
+  .max-\[359px\]\:gap-3 {
+    gap: 0.75rem;
+  }
+
+  .max-\[359px\]\:px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
 @media (min-width: 360px) {
   .min-\[360px\]\:inline {
     display: inline;
@@ -2162,5 +2181,9 @@ select {
 
   .xl\:w-32 {
     width: 8rem;
+  }
+
+  .xl\:gap-8 {
+    gap: 2rem;
   }
 }

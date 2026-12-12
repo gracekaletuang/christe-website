@@ -15,6 +15,11 @@
       display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
       box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
     }
+    dialog.product-dialog::backdrop { background: rgb(23 23 23 / 0.72); }
+    @media (prefers-reduced-motion: no-preference) {
+      dialog.product-dialog[open] { animation: dialog-in 320ms cubic-bezier(0.2, 0, 0, 1); }
+      @keyframes dialog-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    }
     @media (prefers-reduced-motion: no-preference) {
       .reveal-section {
         opacity: 1;
@@ -23,29 +28,29 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261212-2">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261212-5">
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-burgundy selection:text-ivory">
 
   <!-- Sticky Editorial Navigation -->
   <header class="sticky top-0 z-50 bg-ivory border-b border-light-outline">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
-      <a href="#home" class="flex items-center gap-3 shrink-0 font-display text-headline-md uppercase tracking-widest text-brand-black hover:text-burgundy transition-colors duration-state-change">
+    <div class="max-w-7xl mx-auto px-6 max-[359px]:px-4 lg:px-10 h-20 flex items-center justify-between gap-6 max-[359px]:gap-2">
+      <a href="#home" class="flex items-center gap-3 max-[359px]:gap-2 shrink-0 font-display text-headline-md uppercase tracking-widest text-brand-black hover:text-burgundy transition-colors duration-state-change">
         <img src="images/brand/christe-monogram-256.png" alt="CHRISTÉ C + É monogram" width="44" height="44" class="w-10 h-10 md:w-11 md:h-11 shrink-0 object-contain">
         <span>CHRISTÉ</span>
       </a>
 
-      <nav aria-label="Primary" class="hidden lg:flex items-center gap-8">
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-5 xl:gap-8">
         <a href="#home" data-i18n="nav.home" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Home</a>
         <a href="#about" data-i18n="nav.about" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">About</a>
         <a href="#identity" data-i18n="nav.identity" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Identity</a>
         <a href="#products" data-i18n="nav.products" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Products</a>
-        <a href="collection.html" data-i18n="nav.collection" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Collection</a>
+        <a href="#collection" data-i18n="nav.collection" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Collection</a>
         <a href="#packaging" data-i18n="nav.packaging" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Packaging</a>
         <a href="#contact" data-i18n="nav.contact" class="font-label text-label-sm uppercase text-light-on-surface hover:text-burgundy transition-colors duration-state-change whitespace-nowrap">Contact</a>
       </nav>
 
-      <div class="flex items-center gap-4">
+      <div class="flex items-center gap-4 max-[359px]:gap-3">
         <div class="flex items-center gap-2 font-label text-label-sm uppercase" role="group" aria-label="Language switcher">
           <button type="button" data-lang-btn="en" class="lang-btn text-burgundy underline underline-offset-4 transition-colors duration-state-change">EN</button>
           <span class="text-light-outline" aria-hidden="true">|</span>
@@ -66,7 +71,7 @@
         <a href="#colors" data-i18n="nav.colors" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Color Palette</a>
         <a href="#typography" data-i18n="nav.typography" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Typography</a>
         <a href="#products" data-i18n="nav.products" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Products</a>
-        <a href="collection.html" data-i18n="nav.collection" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Collection</a>
+        <a href="#collection" data-i18n="nav.collection" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Collection</a>
         <a href="#packaging" data-i18n="nav.packaging" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Packaging</a>
         <a href="#contact" data-i18n="nav.contact" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface hover:text-burgundy">Contact</a>
       </nav>
@@ -717,6 +722,85 @@
       </div>
     </section>
 
+    <!-- THE COLLECTION -->
+    <section id="collection" class="scroll-mt-20 reveal-section bg-burgundy text-ivory py-20 lg:py-28 border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end border-b border-champagne/30 pb-8">
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <span data-i18n="coll.eyebrow" class="font-label text-label-sm uppercase text-champagne">The Collection</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase tracking-widest text-ivory">The Collection</h2>
+            <p data-i18n="coll.subtitle" class="font-display text-headline-md italic text-cream">Elegance in Every Step.</p>
+          </div>
+          <p data-i18n="coll.intro" class="lg:col-span-5 font-body text-body-md text-cream text-pretty">
+            Every pair carries the CHRISTÉ wordmark hot-stamped in gold foil at the centre of the insole, a quiet signature of the atelier. Select a silhouette to view its details.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-stretch" id="collection-grid">
+          <article class="bg-ivory border border-champagne/40 rounded-none flex flex-col h-full group">
+            <button type="button" data-collection-open="0" class="relative block aspect-[3/4] w-full overflow-hidden bg-cream text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory" aria-label="View details">
+              <img src="images/product-stiletto-heels.jpg" alt="CHRISTÉ deep burgundy silk satin stiletto heels with gold CHRISTÉ wordmark on the insole" loading="lazy" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+              <span class="absolute top-4 left-4 bg-ivory/95 px-3 py-1 font-mono text-mono-sm text-burgundy">No. 01</span>
+              <img src="images/collection/stiletto-heels-insole-badge.jpg" alt="" aria-hidden="true" class="absolute bottom-3 right-3 w-28 h-28 sm:w-32 sm:h-32 lg:w-28 lg:h-28 xl:w-32 xl:h-32 object-cover rounded-full border-2 border-ivory shadow-lg">
+            </button>
+            <div class="p-6 flex flex-col gap-3 flex-1">
+              <p data-i18n="products.cat1Eyebrow" class="font-label text-label-sm uppercase text-burgundy">Evening Poise</p>
+              <h3 data-i18n="products.cat1Title" class="font-title text-title-lg uppercase text-light-on-surface">Stiletto Heels</h3>
+              <p data-i18n="products.cat1Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sleek pointed-toe profiles in silk satin, sculpted to lengthen the silhouette with effortless grace.</p>
+              <div class="mt-auto pt-3">
+                <button type="button" data-collection-open="0" class="inline-flex items-center gap-2 font-label text-label-lg uppercase text-brand-black border-b border-gold pb-1 hover:text-burgundy transition-colors duration-state-change"><span data-i18n="coll.view">View Details</span> <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="bg-ivory border border-champagne/40 rounded-none flex flex-col h-full group">
+            <button type="button" data-collection-open="1" class="relative block aspect-[3/4] w-full overflow-hidden bg-cream text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory" aria-label="View details">
+              <img src="images/product-classic-pumps.jpg" alt="CHRISTÉ warm ivory calfskin pumps with gold CHRISTÉ wordmark on the insole" loading="lazy" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+              <span class="absolute top-4 left-4 bg-ivory/95 px-3 py-1 font-mono text-mono-sm text-burgundy">No. 02</span>
+              <img src="images/collection/classic-pumps-insole-badge.jpg" alt="" aria-hidden="true" class="absolute bottom-3 right-3 w-28 h-28 sm:w-32 sm:h-32 lg:w-28 lg:h-28 xl:w-32 xl:h-32 object-cover rounded-full border-2 border-ivory shadow-lg">
+            </button>
+            <div class="p-6 flex flex-col gap-3 flex-1">
+              <p data-i18n="products.cat2Eyebrow" class="font-label text-label-sm uppercase text-burgundy">Timeless Wardrobe</p>
+              <h3 data-i18n="products.cat2Title" class="font-title text-title-lg uppercase text-light-on-surface">Classic Pumps</h3>
+              <p data-i18n="products.cat2Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">Supple ivory leather and balanced pitch designed for refined daily wear from morning atelier to evening dinner.</p>
+              <div class="mt-auto pt-3">
+                <button type="button" data-collection-open="1" class="inline-flex items-center gap-2 font-label text-label-lg uppercase text-brand-black border-b border-gold pb-1 hover:text-burgundy transition-colors duration-state-change"><span data-i18n="coll.view">View Details</span> <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="bg-ivory border border-champagne/40 rounded-none flex flex-col h-full group">
+            <button type="button" data-collection-open="2" class="relative block aspect-[3/4] w-full overflow-hidden bg-cream text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory" aria-label="View details">
+              <img src="images/product-block-heels.jpg" alt="CHRISTÉ black suede block heels with gold CHRISTÉ wordmark on the insole" loading="lazy" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+              <span class="absolute top-4 left-4 bg-ivory/95 px-3 py-1 font-mono text-mono-sm text-burgundy">No. 03</span>
+              <img src="images/collection/block-heels-insole-badge.jpg" alt="" aria-hidden="true" class="absolute bottom-3 right-3 w-28 h-28 sm:w-32 sm:h-32 lg:w-28 lg:h-28 xl:w-32 xl:h-32 object-cover rounded-full border-2 border-ivory shadow-lg">
+            </button>
+            <div class="p-6 flex flex-col gap-3 flex-1">
+              <p data-i18n="products.cat3Eyebrow" class="font-label text-label-sm uppercase text-burgundy">Architectural Ease</p>
+              <h3 data-i18n="products.cat3Title" class="font-title text-title-lg uppercase text-light-on-surface">Block Heels</h3>
+              <p data-i18n="products.cat3Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">Grounded stability meets velvet suede and subtle brushed gold hardware for confident, unhurried movement.</p>
+              <div class="mt-auto pt-3">
+                <button type="button" data-collection-open="2" class="inline-flex items-center gap-2 font-label text-label-lg uppercase text-brand-black border-b border-gold pb-1 hover:text-burgundy transition-colors duration-state-change"><span data-i18n="coll.view">View Details</span> <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="bg-ivory border border-champagne/40 rounded-none flex flex-col h-full group">
+            <button type="button" data-collection-open="3" class="relative block aspect-[3/4] w-full overflow-hidden bg-cream text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory" aria-label="View details">
+              <img src="images/product-strappy-heels.jpg" alt="CHRISTÉ champagne silk strappy heeled sandals with gold CHRISTÉ wordmark on the insole" loading="lazy" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.03]">
+              <span class="absolute top-4 left-4 bg-ivory/95 px-3 py-1 font-mono text-mono-sm text-burgundy">No. 04</span>
+              <img src="images/collection/strappy-heels-insole-badge.jpg" alt="" aria-hidden="true" class="absolute bottom-3 right-3 w-28 h-28 sm:w-32 sm:h-32 lg:w-28 lg:h-28 xl:w-32 xl:h-32 object-cover rounded-full border-2 border-ivory shadow-lg">
+            </button>
+            <div class="p-6 flex flex-col gap-3 flex-1">
+              <p data-i18n="products.cat4Eyebrow" class="font-label text-label-sm uppercase text-burgundy">Delicate Framing</p>
+              <h3 data-i18n="products.cat4Title" class="font-title text-title-lg uppercase text-light-on-surface">Strappy Heels</h3>
+              <p data-i18n="products.cat4Desc" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fine champagne silk straps that trace the ankle with understated luminosity and feminine restraint.</p>
+              <div class="mt-auto pt-3">
+                <button type="button" data-collection-open="3" class="inline-flex items-center gap-2 font-label text-label-lg uppercase text-brand-black border-b border-gold pb-1 hover:text-burgundy transition-colors duration-state-change"><span data-i18n="coll.view">View Details</span> <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- PAGE 9: PACKAGING DESIGN -->
     <section id="packaging" class="reveal-section bg-light-surface py-20 lg:py-28 border-b border-light-outline">
       <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
@@ -921,6 +1005,42 @@
 
   </main>
 
+  <!-- Collection Product Detail -->
+  <dialog id="collection-dialog" aria-labelledby="cd-title" class="product-dialog p-0 m-auto w-[min(1100px,calc(100vw-24px))] max-h-[calc(100vh-24px)] bg-ivory text-light-on-surface border border-gold/60 rounded-none overflow-y-auto">
+    <div class="grid grid-cols-1 md:grid-cols-12">
+      <div class="md:col-span-7 bg-cream relative">
+        <button type="button" data-close class="md:hidden absolute top-3 right-3 z-10 inline-flex items-center justify-center w-10 h-10 bg-ivory/95 border border-light-outline text-brand-black" aria-label="Close product details">
+          <span aria-hidden="true" class="text-title-lg leading-none">&times;</span>
+        </button>
+        <img id="cd-photo" src="images/product-stiletto-heels.jpg" alt="" class="w-full aspect-[3/4] object-cover">
+      </div>
+      <div class="md:col-span-5 p-6 sm:p-10 flex flex-col gap-6">
+        <div class="flex items-start justify-between gap-4">
+          <span id="cd-number" class="font-mono text-mono-sm text-light-on-surface-variant">No. 01</span>
+          <button type="button" data-close class="hidden md:inline-flex items-center justify-center w-10 h-10 border border-light-outline text-light-on-surface hover:border-brand-black transition-colors duration-state-change" aria-label="Close product details">
+            <span aria-hidden="true" class="text-title-lg leading-none">&times;</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-2">
+          <p id="cd-eyebrow" class="font-label text-label-sm uppercase text-burgundy"></p>
+          <h3 id="cd-title" class="font-display text-headline-lg-mobile md:text-headline-lg uppercase tracking-widest text-brand-black"></h3>
+        </div>
+        <p id="cd-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+        <dl id="cd-specs" class="grid grid-cols-1 gap-3 border-y border-light-outline-variant py-5 font-body text-body-md"></dl>
+        <figure class="flex flex-col gap-3">
+          <figcaption class="font-body text-body-md text-light-on-surface-variant">
+            <span id="cd-sig-label" class="block font-label text-label-sm uppercase text-burgundy mb-1">Insole Signature</span>
+            <span id="cd-sig-text">CHRISTÉ wordmark hot-stamped in gold foil at the centre of the insole.</span>
+          </figcaption>
+          <img id="cd-insole" src="images/collection/stiletto-heels-insole.jpg" alt="" width="900" height="450" class="w-full aspect-[2/1] object-cover border border-gold/60">
+        </figure>
+        <button type="button" data-close class="mt-auto inline-flex items-center justify-center px-8 py-4 bg-burgundy text-ivory border border-burgundy rounded-none uppercase transition-colors duration-state-change hover:bg-brand-black hover:border-brand-black">
+          <span id="cd-back" class="font-label text-label-lg">Back to Collection</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
   <!-- Subtle Copy Confirmation Toast -->
   <div id="copy-toast" class="hidden fixed bottom-6 right-6 z-50 bg-brand-black text-ivory border border-gold px-5 py-3 font-mono text-mono-sm">
     HEX copied to clipboard
@@ -1042,6 +1162,10 @@
           'products.cat4Eyebrow': 'Delicate Framing',
           'products.cat4Title': 'Strappy Heels',
           'products.cat4Desc': 'Fine champagne silk straps that trace the ankle with understated luminosity and feminine restraint.',
+          'coll.eyebrow': 'The Collection',
+          'coll.subtitle': 'Elegance in Every Step.',
+          'coll.intro': 'Every pair carries the CHRISTÉ wordmark hot-stamped in gold foil at the centre of the insole, a quiet signature of the atelier. Select a silhouette to view its details.',
+          'coll.view': 'View Details',
           'visual.eyebrow': '08 — Visual Direction',
           'visual.title': 'Editorial Moodboard & Photography',
           'visual.intro': 'Consistent lighting, tactile materials, and architectural framing ensure every CHRISTÉ photograph feels drawn from the same European fashion house.',
@@ -1200,6 +1324,10 @@
           'products.cat4Eyebrow': 'Bingkai Halus',
           'products.cat4Title': 'Heels Bertali',
           'products.cat4Desc': 'Tali sutra champagne halus yang membingkai pergelangan kaki dengan kilau lembut dan feminitas terukur.',
+          'coll.eyebrow': 'Koleksi',
+          'coll.subtitle': 'Keanggunan dalam Setiap Langkah.',
+          'coll.intro': 'Setiap pasang membawa wordmark CHRISTÉ cetak foil emas di tengah insole, tanda tangan halus dari atelier kami. Pilih siluet untuk melihat detailnya.',
+          'coll.view': 'Lihat Detail',
           'visual.eyebrow': '08 — Arahan Visual',
           'visual.title': 'Moodboard & Fotografi Editorial',
           'visual.intro': 'Pencahayaan yang konsisten, material bertekstur, dan komposisi arsitektural memastikan setiap foto CHRISTÉ mencerminkan rumah mode berkelas.',
@@ -1344,6 +1472,73 @@
       }
     })();
   </script>
-
+  <script>
+    (function () {
+      var dlg = document.getElementById('collection-dialog');
+      if (!dlg) return;
+      var slugs = ['stiletto-heels', 'classic-pumps', 'block-heels', 'strappy-heels'];
+      var copy = {
+        en: {
+          labels: ['Material', 'Colour', 'Details', 'Occasion'],
+          sigLabel: 'Insole Signature', sigText: 'CHRISTÉ wordmark hot-stamped in gold foil at the centre of the insole.', back: 'Back to Collection', close: 'Close product details',
+          items: [
+            { eyebrow: 'Evening Poise', name: 'Stiletto Heels', desc: 'Sleek pointed-toe profiles in silk satin, sculpted to lengthen the silhouette with effortless grace.', specs: ['Silk satin, leather lining', 'Deep Burgundy', 'Champagne-gold edge trim', 'Evening & celebrations'] },
+            { eyebrow: 'Timeless Wardrobe', name: 'Classic Pumps', desc: 'Supple ivory leather and balanced pitch designed for refined daily wear from morning atelier to evening dinner.', specs: ['Calfskin leather', 'Warm Ivory', 'Champagne-gold heel band', 'Day to evening'] },
+            { eyebrow: 'Architectural Ease', name: 'Block Heels', desc: 'Grounded stability meets velvet suede and subtle brushed gold hardware for confident, unhurried movement.', specs: ['Velvet suede', 'Obsidian Black', 'Brushed gold buckle strap', 'Everyday elegance'] },
+            { eyebrow: 'Delicate Framing', name: 'Strappy Heels', desc: 'Fine champagne silk straps that trace the ankle with understated luminosity and feminine restraint.', specs: ['Silk satin straps', 'Champagne Gold', 'Adjustable ankle buckle', 'Soirées & weddings'] }
+          ]
+        },
+        id: {
+          labels: ['Bahan', 'Warna', 'Detail', 'Acara'],
+          sigLabel: 'Tanda Tangan Insole', sigText: 'Wordmark CHRISTÉ cetak foil emas di tengah insole.', back: 'Kembali ke Koleksi', close: 'Tutup detail produk',
+          items: [
+            { eyebrow: 'Pesona Malam', name: 'Heels Stiletto', desc: 'Siluet ujung lancip berbahan satin sutra yang dirancang untuk memperpanjang garis kaki dengan anggun.', specs: ['Satin sutra, lapisan kulit', 'Burgundy Tua', 'Lis tepi champagne-gold', 'Malam hari & perayaan'] },
+            { eyebrow: 'Koleksi Abadi', name: 'Pumps Klasik', desc: 'Kulit lembut berwarna ivory dengan kemiringan seimbang untuk menemani aktivitas dari pagi hingga makan malam.', specs: ['Kulit anak sapi', 'Ivory Hangat', 'Lis hak champagne-gold', 'Siang hingga malam'] },
+            { eyebrow: 'Kenyamanan Arsitektural', name: 'Heels Hak Tebal', desc: 'Stabilitas hak kokoh berpadu dengan bahan suede beludru dan gesper emas lembut untuk langkah mantap.', specs: ['Suede beludru', 'Hitam Obsidian', 'Tali gesper emas brushed', 'Elegan sehari-hari'] },
+            { eyebrow: 'Bingkai Halus', name: 'Heels Bertali', desc: 'Tali sutra champagne halus yang membingkai pergelangan kaki dengan kilau lembut dan feminitas terukur.', specs: ['Tali satin sutra', 'Champagne Gold', 'Gesper pergelangan yang dapat diatur', 'Pesta & pernikahan'] }
+          ]
+        }
+      };
+      var lastTrigger = null;
+      function open(i) {
+        var lang = document.documentElement.getAttribute('lang') === 'id' ? 'id' : 'en';
+        var c = copy[lang], p = c.items[i], slug = slugs[i];
+        document.getElementById('cd-photo').src = 'images/product-' + slug + '.jpg';
+        document.getElementById('cd-photo').alt = 'CHRISTÉ ' + p.name;
+        document.getElementById('cd-insole').src = 'images/collection/' + slug + '-insole.jpg';
+        document.getElementById('cd-insole').alt = 'CHRISTÉ — ' + p.name + ' insole';
+        document.getElementById('cd-number').textContent = 'No. 0' + (i + 1);
+        document.getElementById('cd-eyebrow').textContent = p.eyebrow;
+        document.getElementById('cd-title').textContent = p.name;
+        document.getElementById('cd-desc').textContent = p.desc;
+        document.getElementById('cd-sig-label').textContent = c.sigLabel;
+        document.getElementById('cd-sig-text').textContent = c.sigText;
+        document.getElementById('cd-back').textContent = c.back;
+        dlg.querySelectorAll('[aria-label="Close product details"], [data-close][aria-label]').forEach(function (b) { b.setAttribute('aria-label', c.close); });
+        document.getElementById('cd-specs').innerHTML = p.specs.map(function (v, k) {
+          return '<div class="flex justify-between gap-6"><dt class="font-label text-label-sm uppercase text-light-on-surface-variant">' + c.labels[k] + '</dt><dd class="text-right text-brand-black">' + v + '</dd></div>';
+        }).join('');
+        if (typeof dlg.showModal === 'function') { dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+        document.body.style.overflow = 'hidden';
+        dlg.scrollTop = 0;
+      }
+      function close() {
+        if (typeof dlg.close === 'function') { dlg.close(); } else { dlg.removeAttribute('open'); }
+      }
+      dlg.addEventListener('close', function () {
+        document.body.style.overflow = '';
+        if (lastTrigger) { lastTrigger.focus(); }
+      });
+      document.getElementById('collection-grid').addEventListener('click', function (e) {
+        var t = e.target.closest('[data-collection-open]');
+        if (!t) return;
+        lastTrigger = t;
+        open(Number(t.getAttribute('data-collection-open')));
+      });
+      dlg.addEventListener('click', function (e) {
+        if (e.target.closest('[data-close]') || e.target === dlg) close();
+      });
+    })();
+  </script>
 
 </body></html>
